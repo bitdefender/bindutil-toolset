@@ -1,0 +1,16 @@
+LIBRARY amsi
+EXPORTS
+   AmsiCloseSession     @1
+   AmsiInitialize       @2
+   AmsiNotifyOperation  @3
+   AmsiOpenSession      @4
+   AmsiScanBuffer       @5
+   AmsiScanString       @6
+   AmsiUacInitialize    @7
+   AmsiUacScan          @8
+   AmsiUacUninitialize  @9
+   AmsiUninitialize     @10
+   DllGetClassObject    PRIVATE
+   DllCanUnloadNow      PRIVATE
+   DllRegisterServer    PRIVATE
+   DllUnregisterServer  PRIVATE
